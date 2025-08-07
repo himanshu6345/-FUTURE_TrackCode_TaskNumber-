@@ -1,0 +1,109 @@
+# 🌐 AI-Powered Website Using No-Code Tools
+
+This project demonstrates how to build a fully functional **AI-integrated website** using **no-code tools**. It focuses on implementing smart features such as AI-generated content, design automation, and personalized user experience — all without writing a single line of code.
+
+---
+
+## 🧠 Skills Gained
+
+- Website development using no-code tools  
+- AI integration (text generation, smart UX)  
+- UI/UX design using Figma  
+- Workflow automation with Zapier  
+
+---
+
+## 🛠️ Tools Used
+
+| Purpose | Tool |
+|--------|------|
+| Website Builder | Wix AI / WordPress AI / Webflow AI |
+| Design | Figma |
+| Automation | Zapier |
+| AI Features | Built-in AI tools in selected platform |
+
+---
+
+## 📝 Task Description
+
+Build a responsive, AI-powered website using any of the no-code platforms. The website should:
+- Use **AI to assist with design/layout**
+- Generate content like blog posts, service descriptions, FAQs using AI
+- Personalize user experience based on visitor inputs or behavior
+- Optionally integrate automation using Zapier (e.g., email responses, lead capture)
+
+---
+
+## 📂 Deliverables
+
+- ✅ Fully functional website URL
+- ✅ Screenshots or video walkthrough of features
+- ✅ AI-generated content (text/image samples)
+- ✅ Automation example (e.g., form > Zapier > email flow)
+
+---
+
+## 💡 Suggested Use Cases
+
+- Personal Portfolio with AI-written bio and blogs  
+- Business Website with smart FAQ and contact responses  
+- AI-powered Product Landing Page with smart recommendations  
+- Booking Website with automated follow-up using Zapier  
+
+---
+
+## 🚀 How to Build
+
+### Step 1: Choose Platform
+Pick one of:
+- **Wix AI** – Great for fast AI-generated layouts
+- **WordPress AI (with plugins)** – Flexible, content-focused
+- **Webflow AI** – Advanced design with AI writing assistance
+
+### Step 2: Generate Design
+- Use AI layout suggestions
+- Customize structure, colors, fonts
+
+### Step 3: Add AI Content
+- Use AI tools to write:
+  - Homepage content
+  - Service descriptions
+  - Blog posts
+  - FAQs
+
+### Step 4: Automate with Zapier (Optional)
+- Example: Form submission → Email alert → Google Sheet entry
+
+### Step 5: Finalize & Publish
+- Test on mobile/desktop
+- Share your live URL
+
+---
+
+## 🔍 Example Project
+
+| Element | Example |
+|--------|---------|
+| Platform | Wix AI |
+| Website | https://ai-business-site.wixsite.com/home |
+| Features | AI-written homepage, smart contact form, Zapier automation |
+| Automation | Contact form → Email + Airtable log |
+| Design | Generated layout + edited in Figma |
+
+---
+
+## 🙌 Credits
+
+- Website by [Your Name]  
+- AI integration using [Selected Tool]  
+- Design enhancements via Figma  
+- Automation via Zapier  
+
+---
+
+## 📫 Contact
+
+For collaborations or queries:  
+📧 your.email@example.com  
+🌐 yourportfolio.site
+
