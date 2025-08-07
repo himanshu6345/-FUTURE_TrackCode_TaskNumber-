@@ -1,0 +1,70 @@
+# 🤖 Custom Chatbot Persona Creator
+
+This project showcases how to build AI-powered **chatbot personas** using **prompt engineering** and **no-code chatbot tools** like Tidio, Landbot, or Chatbot.com. It focuses on creating engaging, goal-specific assistants like a virtual **therapist**, **tutor**, or **travel guide**.
+
+---
+
+## 🎯 Task Objective
+
+Design and implement chatbot personalities that:
+- Respond in a natural, human-like tone
+- Align with their specific role (e.g., tutor, guide, etc.)
+- Follow well-defined conversation flows
+- Leverage prompts for contextual, relevant replies
+
+---
+
+## 🧠 Skills Gained
+
+- Prompt Engineering & Persona Scripting  
+- Chatbot UX & Flow Design  
+- Tone and Intent Control  
+- No-Code Chatbot Integration  
+
+---
+
+## 🛠️ Tools Used
+
+| Purpose | Tool |
+|--------|------|
+| Chatbot Builder | Tidio, Chatbot.com, Landbot |
+| Prompt Writing & Flow | Notion / Google Docs |
+| AI Integration | OpenAI API (Optional) |
+
+---
+
+## 📂 Deliverables
+
+- ✅ **3 Chatbot Persona Documentation Files** (`therapist.md`, `tutor.md`, `travel_guide.md`)
+- ✅ **1 Working Chatbot Demo** (hosted via chatbot builder link)
+- ✅ **Sample Conversation Flows** (images or diagrams)
+- ✅ **Prompt Chain Documentation** (prompt examples for each persona)
+
+---
+
+## 🧑‍💻 Chatbot Personas Designed
+
+### 1. 🎓 AI Tutor
+- Subject: Python Basics
+- Tone: Friendly and helpful
+- Prompts: “Explain loops in Python with examples.”
+
+### 2. 🧳 Travel Guide
+- Location Expert: Paris
+- Tone: Energetic, informative
+- Prompts: “Suggest a 3-day itinerary in Paris for first-time visitors.”
+
+### 3. 🧠 AI Therapist
+- Tone: Calm, empathetic
+- Role: Basic emotional support bot (non-clinical)
+- Prompts: “I feel anxious lately, what should I do?”
+
+---
+
+## 📈 Sample Chat Flow (Tutor Bot)
+
+```flow
+User: "Can you teach me about Python loops?"  
+Bot: "Sure! Let's start with 'for' loops. Here's a basic example..."  
+User: "Can you give a real-life analogy?"  
+Bot: "Think of a 'for' loop like checking every book on a shelf one by one..."
