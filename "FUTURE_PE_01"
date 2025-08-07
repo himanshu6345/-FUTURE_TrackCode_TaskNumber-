@@ -1,0 +1,43 @@
+TASK 1
+🔹 Task: Use prompt chains to generate engaging YouTube video titles, scripts, and
+thumbnail ideas from a selected niche. Create a full YouTube video using AI tools.🧠 Prompt Chain Workflow
+🔹 Step 1: Niche Selection
+Prompt:
+“Suggest 5 high-engagement YouTube video niches for beginners using AI.”
+Choose 1 (e.g., AI tools for productivity, tech trends, personal finance).
+🔹 Step 2: Title & Hook
+Prompt:
+“Give me 5 viral YouTube video title ideas in the [chosen niche]. The titles should be click-worthy, emotional, and under 60 characters.”
+Choose the best one.
+🔹 Step 3: Script Generation
+Prompt:
+“Write a YouTube video script based on the title: '[insert title]'. The script should be 1000–1200 words, structured with an engaging hook, informative middle, and strong CTA.”
+You can refine or split this into:
+Hook prompt
+Middle content prompt
+Outro/CTA prompt
+🔹 Step 4: Thumbnail Text + Image
+Prompt for Text (ChatGPT):
+“Suggest 3 thumbnail text lines for this video. Keep them short (2–4 words), bold, emotional, and different from the title.”
+Prompt for Image (DALL·E or Midjourney):
+“Create a thumbnail image showing [e.g., a robot working at a desk, futuristic city, person shocked by AI result, etc.] for a YouTube video about [insert title topic].”
+Or use Canva to create your own mockup with image + text.
+🔹 Step 5: AI Video Creation
+Use Pictory or InVideo:
+Paste the script
+Add scenes automatically
+Customize visuals, music, and voiceover
+Download final video
+✅ Sample Structure (YouTube Package)
+Section	Example Output
+Niche	AI Tools for Productivity
+Title	“This AI Tool Will Save You 10 Hours a Week!”
+Thumbnail Text	“Time-Saving Secret!”
+Script	1200 words (Intro, Body, CTA)
+Thumbnail	Canva mockup or DALL·E image
+Final Video	MP4 (2–4 mins, edited in Pictory)
+📋 Submission Checklist
+ Prompt chain (PDF/Notion/Doc)
+ Script (Word/Google Doc)
+ Thumbnail (image + text)
+ Final video (MP4 or link)
