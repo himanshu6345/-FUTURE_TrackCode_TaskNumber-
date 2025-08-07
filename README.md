@@ -89,3 +89,22 @@ The goal is to use AI tools to:
 
 For questions or collaborations, reach out at: [my_email: Himanshuprajapat6354@gmail.com]
 
+
+
+
+## Task 2: Build an AI-Powered Website Using a No-Code Tool:
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
